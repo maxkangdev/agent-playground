@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env / tooling caches
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env & secrets
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code / agent tooling (not part of the project)
+.agents/
+.claude/
+
+# Local planning / publishing scratch (not for the public repo)
+REFACTOR_PLAN.md
+docs/
+assets/SCREENSHOT_GUIDE.md
